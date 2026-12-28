@@ -1,5 +1,5 @@
 /* BulutX ilovasi: internet bo'lmaganda tushunarli sahifa ko'rsatadi. Shaxsiy havolalar (?s=...) saqlanmaydi. */
-var KESH = "bulutx-1";
+var KESH = "bulutx-2";
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(KESH).then(function (c) { return c.addAll(["/oflayn.html", "/ikon-192.png"]); }).then(function () { return self.skipWaiting(); }));
 });
