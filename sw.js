@@ -11,5 +11,5 @@ self.addEventListener("fetch", function (e) {
   if (u.origin !== location.origin) return;
   if (u.pathname === "/ikon-192.png") { e.respondWith(caches.match("/ikon-192.png").then(function (r) { return r || fetch(e.request); })); return; }
   if (e.request.mode !== "navigate") return;
-  e.respondWith(fetch(e.request).catch(function () { return caches.match("/oflayn.html"); }));
+  e.respondWith(fetch(u.href, { cache: "no-cache", credentials: "same-origin" }).catch(function () { return caches.match("/oflayn.html"); }));
 });
