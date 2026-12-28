@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://bulutx-qdu.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Crect width='120' height='120' rx='27' fill='%231F5C45'/%3E%3Cpath transform='translate%2813.20 13.59%29 scale%280.78%29' fill='none' stroke='%23fff' stroke-width='14' stroke-linecap='round' stroke-linejoin='round' d='M34 107L69 79.5Q78.5 72 87 72A18 18 0 0 0 87.7 36.0A28 28 0 0 0 32.3 36.0A18 18 0 0 0 33 72Q41.5 72 51 79.5L86 107'/%3E%3C/svg%3E">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="apple-touch-icon" href="/ikon-apple-180.png">
+<link rel="apple-touch-icon" href="/logo2-apple-180.png">
 <meta name="theme-color" content="#E6F4EA">
 <meta name="apple-mobile-web-app-title" content="BulutX">
 <style>
@@ -26,23 +26,20 @@ body.orn iframe{height:calc(100% - var(--b,0px))}
 #ornb{padding:0 1rem;border:1.5px solid #16181D;background:#1F5C45;color:#fff}#ornb[hidden]{display:none}#ornx{min-width:44px;border:0;background:none;color:#16181D;font-size:1.3rem}
 #orn button:focus-visible{outline:3px solid #2457C5;outline-offset:2px}
 .yuk{max-width:40rem;margin:0 auto;padding:12vh 1.25rem 2rem;color:#545862;line-height:1.55}
-.yuk h1{display:flex;align-items:center;gap:.7rem;color:#1F5C45;font-size:2.2rem;font-weight:800;letter-spacing:-.03em;line-height:1.1;margin:0 0 1.2rem}
-.yuk h1 svg{width:66px;height:66px;flex:none;animation:yq 1.8s ease-in-out infinite}
-@keyframes yq{50%{opacity:.45}}
-@media (prefers-reduced-motion:reduce){.yuk h1 svg{animation:none}}
+.yuk h1{color:#16181D;font-size:1.7rem;line-height:1.2;margin:0 0 1rem}
 .yuk a{color:#1F5C45}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "BulutX", "alternateName": ["BulutX QDU", "Bulutx_edu_bot"], "url": "https://bulutx-qdu.github.io/", "inLanguage": ["uz", "ru", "en"], "description": "BulutX — Qo‘qon davlat universiteti talabalari uchun bulutli platforma: bulutli texnologiyalar bo‘yicha qisqa darslar, kasbga mos interaktiv topshiriqlar, AI yordamchi va portfolio."}</script>
 </head>
 <body>
 <main class="yuk">
-<h1><svg viewBox="0 0 120 120" fill="none" stroke="#1F5C45" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M34 107L69 79.5Q78.5 72 87 72A18 18 0 0 0 87.7 36.0A28 28 0 0 0 32.3 36.0A18 18 0 0 0 33 72Q41.5 72 51 79.5L86 107"/></svg>bulutX</h1>
+<h1>BulutX</h1>
 <p>Qo‘qon davlat universiteti talabalari uchun. Bulutli texnologiyalar bo‘yicha qisqa darslar, kasbga mos interaktiv topshiriqlar, AI yordamchi, refleksiya va shaxsiy portfolio bir joyda.</p>
 <p role="status">Sayt yuklanmoqda… Uzoq kutilsa, internetni tekshirib, <a href="/">sahifani qayta oching</a>.</p>
 <p><a href="/haqida.html">BulutX haqida batafsil</a></p>
 </main>
 <iframe id="sayt" title="BulutX" allow="clipboard-write"></iframe>
-<aside id="orn" aria-label="Ilovani o‘rnatish" hidden><img src="/ikon-192.png" alt="" width="40" height="40"><p id="ornm"></p><button id="ornb" type="button" hidden>O‘rnatish</button><button id="ornx" type="button" aria-label="Yopish">×</button></aside>
+<aside id="orn" aria-label="Ilovani o‘rnatish" hidden><img src="/logo2-192.png" alt="" width="40" height="40"><p id="ornm"></p><button id="ornb" type="button" hidden>O‘rnatish</button><button id="ornx" type="button" aria-label="Yopish">×</button></aside>
 <noscript><p style="padding:2rem">Saytni ochish uchun brauzerda JavaScript yoqilgan bo'lishi kerak.</p></noscript>
 <script>
 var MANZIL = "https://script.google.com/macros/s/AKfycbwey5vBGqqvUe0YkhoYlgf3uV6WgBwHM2ZFkPqSjpAPKCpgeFek_6s9hIyK9e_wKdbn/exec";
@@ -71,14 +68,13 @@ document.getElementById("sayt").src = MANZIL + (s && KALIT.test(s) ? "?s=" + s :
   addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); taklif = e; b.textContent = "O‘rnatish"; och(MATN, true); });
   addEventListener("appinstalled", function () { yop(365); });
   b.onclick = function () {
-    if (ichki) { location.href = "intent://bulutx-qdu.github.io/#Intent;scheme=https;package=com.android.chrome;end"; return; }
     /* brauzer o'rnatish oynasini bermagan bo'lsa, menyu orqali yo'l ko'rsatiladi */
     if (!taklif) { och("Brauzer menyusini (⋮) bosing, keyin “Ilovani o‘rnatish” (Установить приложение) yoki “Bosh ekranga qo‘shish” (Добавить на главный экран)ni tanlang", false); return; }
     taklif.prompt(); taklif.userChoice.then(function (r) { yop(r.outcome === "accepted" ? 365 : 3); }); taklif = null;
   };
   document.getElementById("ornx").onclick = function () { yop(3); };
   if (/iPhone|iPad|iPod/.test(navigator.userAgent)) och("Ilova qilib o‘rnatish: pastdagi “Ulashish” belgisini, keyin “Ekranga qo‘shish”ni bosing", false);
-  else if (ichki) { b.textContent = "Chrome’da ochish"; och("O‘rnatish uchun Chrome’da oching", true); }
+  else if (ichki) och("O‘rnatish uchun tepadagi ⋮ ni bosing, keyin “Open in browser” (Открыть в браузере)ni tanlang", false);
   else setTimeout(function () { if (!taklif && q.hidden) och(MATN, true); }, 3000);
 })();
 </script>
